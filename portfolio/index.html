@@ -9,7 +9,7 @@
   <title>OMW · Melvin Gruesbeck</title>
 
   <!-- meta tags -->
-  <meta name="description" content="OMW: one person and a team of AI agents, eight days, a product, a brand and a launch plan. How I run operations, design and communications with AI agents.">
+  <meta name="description" content="OMW: one person and a team of AI agents, twelve days, a product, a brand and a launch plan. How I run operations, design and communications with AI agents.">
   <meta name="author" content="Melvin Gruesbeck">
   <meta name="theme-color" content="#fafafa">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -25,7 +25,7 @@
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Melvin Gruesbeck">
   <meta property="og:title" content="OMW · Melvin Gruesbeck">
-  <meta property="og:description" content="One person and a team of AI agents. Eight days. A product, a brand and a launch plan.">
+  <meta property="og:description" content="One person and a team of AI agents. Twelve days. A product, a brand and a launch plan.">
   <meta property="og:url" content="https://mgruesbeck.sh/portfolio/">
   <meta property="og:image" content="https://mgruesbeck.sh/assets/portfolio-og.jpg">
   <meta property="og:image:width" content="1200">
@@ -121,6 +121,7 @@ figcaption .st { color: var(--green); } figcaption .st.m { color: var(--amber); 
 .g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .g3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .g4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.ba { align-items: start; }
 .gw { display: grid; grid-template-columns: 3fr 1fr; gap: 20px; align-items: end; }
 /* a grid item may shrink below its widest line, so a code block scrolls inside its box instead of widening the page */
 .g2 > *, .g3 > *, .g4 > *, .gw > * { min-width: 0; }
@@ -206,18 +207,18 @@ figcaption .st { color: var(--green); } figcaption .st.m { color: var(--amber); 
 <div class="o">
   <h1>omw<i>.</i></h1>
   <p class="dim">an app for making plans with friends, in person</p>
-  <p class="big">One person and a team of AI agents. Eight days. A product, a brand and a launch plan.</p>
+  <p class="big">One person and a team of AI agents. Twelve days. A product, a brand and a launch plan.</p>
   <p class="lead">I ran business infrastructure at Profluent, an AI startup, through its $35M and $106M rounds. OMW shows how I’d run operations, design and communications with AI agents: clear rules, fast rounds of testing, and every decision made by a person.</p>
   <p class="lk"><span hidden><a class="em" href="#">Email me for a walkthrough</a></span></p>
-  <p>OMW turns “we should hang out” into a plan. Start one (a game night, a cookout, a club ride), drop the link in the group chat, and friends tap I’m in. No account needed to start. Everyone who joins gets a chat, a calendar invite, rides, a shared list and directions.</p>
+  <p>OMW turns “we should hang out” into a plan. Start one (a game night, a picnic, a club hike), drop the link in the group chat, and friends tap I’m in. No account needed to start. Everyone who joins gets a chat, a calendar invite, rides, a shared list and directions.</p>
   <div class="wide hero">
     <a class="sh" href="img/s-landing-desktop.webp" data-name="landing page" data-cap="The landing page: “Fewer followers. Better friends.” A plan being typed over a public-domain painting chosen for the season." data-w="1440" data-h="900"><div class="win"><div class="bar"><i></i><i></i><i></i><span>omw.now</span></div><img src="img/s-landing-desktop.webp" width="1440" height="900" alt="The OMW landing page with the headline “Fewer followers. Better friends.” and a club ride plan being typed over a public-domain painting" fetchpriority="high"></div></a>
     <a class="sh ph" href="img/s-link-phone.webp" data-name="plan link, phone" data-cap="A shared plan link: the area shows, the exact spot shows once you’re in." data-w="390" data-h="844"><img src="img/s-link-phone.webp" width="390" height="844" alt="A shared plan link on a phone: a Tilden ridge hike that shows only the area, with I’m in and Can’t go buttons"></a>
   </div>
   <dl class="kv">
-    <dt>built</dt><dd>November 19–26, 2026, solo, with Claude Code</dd>
+    <dt>built</dt><dd>November 19–30, 2026, solo, with Claude Code</dd>
     <dt>role</dt><dd>Product, launch, brand, interface, copy, engineering, security</dd>
-    <dt>status</dt><dd>Ready for an invite-only release with a waitlist. Open sign-up is built and waits on legal review.</dd>
+    <dt>status</dt><dd>Live, invite-only, with a waitlist. Open sign-up is built and waits on legal review.</dd>
     <dt>stack</dt><dd>Expo + React Native Web, Supabase Postgres, Cloudflare Workers</dd>
   </dl>
 </div>
@@ -225,7 +226,7 @@ figcaption .st { color: var(--green); } figcaption .st.m { color: var(--amber); 
 <p class="p" role="heading" aria-level="2"><span aria-hidden="true"><span class="u">mgruesbeck</span> <span class="w">~/portfolio/omw.now</span> <span class="ar">❯</span> </span><span class="cmd">git log --oneline --reverse</span> <span class="cm"># how it was made</span></p>
 <div class="o">
   <p class="big">Build it. Test it. Decide. Build it again.</p>
-  <p>OMW went through twelve rounds. In each one, AI agents played real users and specialist reviewers. I read the results, made the calls, and the next round started from what the last one found.</p>
+  <p>OMW went through thirteen rounds. In each one, AI agents played real users and specialist reviewers. I read the results, made the calls, and the next round started from what the last one found.</p>
   <ol class="gates">
     <li><span class="st">1</span><span><span class="t">A working first version in a week</span><span class="g">Features that didn’t earn their place were cut within a day</span></span></li>
     <li><span class="st">2</span><span><span class="t">Four agents use it as a group of friends on three trips</span><span class="g">40 findings, all addressed in the next build</span></span></li>
@@ -234,6 +235,7 @@ figcaption .st { color: var(--green); } figcaption .st.m { color: var(--amber); 
     <li><span class="st">5</span><span><span class="t">Ten testers, then reviews from marketing, engineering, design, content, legal and security</span><span class="g">Every issue got a recommended fix</span></span></li>
     <li><span class="st">6</span><span><span class="t">The launch build</span><span class="g">Waitlist, repeating plans, host approval, plans for families</span></span></li>
     <li><span class="st">7</span><span><span class="t">Ten testers on the live app</span><span class="g">15 of 16 findings fixed the same evening</span></span></li>
+    <li><span class="st">8</span><span><span class="t">Tools for every sport, then two passes that cut most of them</span><span class="g">About 4,300 lines out, and five rules in the design doc</span></span></li>
   </ol>
   <p class="dim">Steps 3 to 7 took about 30 hours.</p>
 </div>
@@ -271,6 +273,30 @@ figcaption .st { color: var(--green); } figcaption .st.m { color: var(--amber); 
   </ul>
 </div>
 
+<p class="p" role="heading" aria-level="2"><span aria-hidden="true"><span class="u">mgruesbeck</span> <span class="w">~/portfolio/omw.now</span> <span class="ar">❯</span> </span><span class="cmd">git diff --stat round-13..simplify-2 -- src/</span> <span class="cm"># building less</span></p>
+<div class="o">
+  <p class="big">Round 13 gave every sport its own tools. Two days later I cut most of them back out.</p>
+  <p>Climbers got a route browser, sailors a shore compass, and hosts a go / no-go call, extra map points and crew radio. Each made sense on its own. Together they buried a game night under settings it didn’t need. Two simplify passes set one rule: a plain plan stays plain, and the screen says each thing once.</p>
+<pre class="code"><span class="hh">@@ two simplify passes, November 29–30 @@</span>
+ 106 files changed
+<span class="add">+ 1,324 lines</span><span class="del">− 4,298 lines</span></pre>
+  <div class="wide g4 ba">
+    <figure><a class="sh ph" href="img/s-before-game-phone.webp" data-name="game night, before" data-cap="Before (November 28): a game night you’ve joined ends in a “You and this plan” section, with an Add to plan row and a First season badge." data-w="780" data-h="3460"><img src="img/s-before-game-phone.webp" width="780" height="3460" alt="The full game night plan page before the simplify passes: the plan, who’s going, chat, crew notes, an Add to plan row and a five-row You and this plan section" loading="lazy"></a><figcaption><span class="b">game night · before</span>Settings rows under every plan.</figcaption></figure>
+    <figure><a class="sh ph" href="img/s-after-game-phone.webp" data-name="game night, after" data-cap="After (November 30): the same plan. Settings, Add to plan and Leave this plan moved into More. The page is a third shorter." data-w="780" data-h="2418"><img src="img/s-after-game-phone.webp" width="780" height="2418" alt="The same game night plan page after the simplify passes: the plan, who’s going, chat and crew notes, then the Late or can’t go and Chat buttons" loading="lazy"></a><figcaption><span class="b st">game night · after</span>The plan, the people, the list.</figcaption></figure>
+    <figure><a class="sh ph" href="img/s-before-climb-phone.webp" data-name="your climb, before" data-cap="Before: the host’s view of a climbing day. Get it ready has five steps, and the page ends in switches." data-w="780" data-h="4052"><img src="img/s-before-climb-phone.webp" width="780" height="4052" alt="The host view of a climbing plan before the simplify passes: a five-step Get it ready card, including Add a point and Offer a ride, and a list of switches at the end" loading="lazy"></a><figcaption><span class="b">hosting a climb · before</span>Five steps to get it ready.</figcaption></figure>
+    <figure><a class="sh ph" href="img/s-after-climb-phone.webp" data-name="your climb, after" data-cap="After: Get it ready asks only what’s left (the bring list, and a trip plan for a remote spot) and goes away once those are done." data-w="780" data-h="2566"><img src="img/s-after-climb-phone.webp" width="780" height="2566" alt="The host view of the same climbing plan after the simplify passes: Get it ready shows two steps, a bring list and a trip plan" loading="lazy"></a><figcaption><span class="b st">hosting a climb · after</span>Only what’s left to do.</figcaption></figure>
+  </div>
+  <p>Out went the go / no-go call, level and gear, the shore compass, extra map points, the climbing route browser, crew radio and voice clips. The passes left five rules in the design doc, so the next round can’t quietly put them back:</p>
+  <ol class="gates">
+    <li><span class="st">1</span><span><span class="t">One job</span><span class="g">OMW gets a plan made and gets friends to say “I’m in”.</span></span></li>
+    <li><span class="st">2</span><span><span class="t">A plain plan stays plain</span><span class="g">What, when, where, who’s going and chat.</span></span></li>
+    <li><span class="st">3</span><span><span class="t">Add-ons are asked for</span><span class="g">Nothing optional is offered on the page by default.</span></span></li>
+    <li><span class="st">4</span><span><span class="t">One in, one out</span><span class="g">A new feature names what it replaces.</span></span></li>
+    <li><span class="st">5</span><span><span class="t">Use it or lose it</span><span class="g">An add-on few plans use is hidden or retired.</span></span></li>
+  </ol>
+  <p class="dim">Safety comes first: no rule removes or hides a life-safety line. Nothing anyone saved was deleted.</p>
+</div>
+
 <p class="p" role="heading" aria-level="2"><span aria-hidden="true"><span class="u">mgruesbeck</span> <span class="w">~/portfolio/omw.now</span> <span class="ar">❯</span> </span><span class="cmd">cat docs/LAUNCH.md</span> <span class="cm"># the launch plan</span></p>
 <div class="o">
   <p class="big">Every growth idea has to make a real plan more likely to happen, or happen more safely.</p>
@@ -299,12 +325,12 @@ figcaption .st { color: var(--green); } figcaption .st.m { color: var(--amber); 
   </div>
   <p class="b">Opening in stages</p>
   <ol class="gates">
-    <li class="now"><span class="st">1</span><span><span class="t">Invite-only: friends join through plan links and invites</span><span class="g">a friend joins from a link, and a stranger lands on the waitlist</span></span></li>
+    <li class="now"><span class="st">1</span><span><span class="t">Invite-only: friends join through plan links and invites</span><span class="g">live now</span></span></li>
     <li><span class="st">2</span><span><span class="t">Invites from the waitlist, in small daily batches</span><span class="g">every invite arrives and signs up cleanly</span></span></li>
     <li><span class="st">3</span><span><span class="t">Company formed and the terms reviewed by a lawyer</span><span class="g">both done</span></span></li>
     <li><span class="st">4</span><span><span class="t">Open sign-up, capped per hour and watched closely for two days</span><span class="g">reports handled within a day</span></span></li>
   </ol>
-  <p class="dim">Stage 1 is ready to ship. Open sign-up is already built: it is one setting away.</p>
+  <p class="dim">Stage 1 is live. Open sign-up is already built: it is one setting away.</p>
 </div>
 
 <p class="p" role="heading" aria-level="2"><span aria-hidden="true"><span class="u">mgruesbeck</span> <span class="w">~/portfolio/omw.now</span> <span class="ar">❯</span> </span><span class="cmd">open screens/</span> <span class="cm"># the product</span></p>
@@ -318,7 +344,7 @@ figcaption .st { color: var(--green); } figcaption .st.m { color: var(--amber); 
   </div>
   <p>For ski days, climbs and long drives, OMW adds the outdoor tools: maps saved for offline, a trip plan with a back-by time, and a “Not back yet” alert to the people you chose.</p>
   <div class="g3">
-    <figure><a class="sh ph" href="img/s-topo-phone.webp" data-name="offline maps" data-cap="Maps around your plans save themselves for offline: the meet-up, the spot, and the climb between them." data-w="390" data-h="844"><img src="img/s-topo-phone.webp" width="390" height="844" alt="A topo map saved for offline use" loading="lazy"></a><figcaption><span class="b">offline maps</span>Saved before you lose signal.</figcaption></figure>
+    <figure><a class="sh ph" href="img/s-topo-phone.webp" data-name="offline maps" data-cap="Save the map around a plan for offline: the meet-up, the spot, and the climb between them." data-w="390" data-h="844"><img src="img/s-topo-phone.webp" width="390" height="844" alt="A topo map saved for offline use" loading="lazy"></a><figcaption><span class="b">offline maps</span>Saved before you lose signal.</figcaption></figure>
     <figure><a class="sh ph" href="img/s-out-now-phone.webp" data-name="trip plan" data-cap="A trip plan: back-by time and who to tell. It ends on its own." data-w="390" data-h="844"><img src="img/s-out-now-phone.webp" width="390" height="844" alt="An Out now screen with a trip plan and a back-by time" loading="lazy"></a><figcaption><span class="b">trip plan</span>Back by when, and who to tell.</figcaption></figure>
     <figure><a class="sh ph" href="img/s-costs-phone.webp" data-name="costs" data-cap="Who owes whom, in as few payments as possible." data-w="390" data-h="844"><img src="img/s-costs-phone.webp" width="390" height="844" alt="Trip costs split between the group" loading="lazy"></a><figcaption><span class="b">costs</span>Split fairly, settled in the fewest payments.</figcaption></figure>
   </div>
@@ -340,7 +366,7 @@ figcaption .st { color: var(--green); } figcaption .st.m { color: var(--amber); 
 <div class="o">
   <p>Ten landing page concepts, narrowed by specialist reviews and visitor scores. The page that won leads with the problem everyone knows: the forty-message group chat that never becomes a plan.</p>
   <div class="g2">
-    <figure><a class="sh" href="img/s-landing-desktop.webp" data-name="the paintings" data-cap="Public-domain art from the Art Institute of Chicago, chosen for the season where the visitor is." data-w="1440" data-h="900"><div class="win"><img src="img/s-landing-desktop.webp" width="1440" height="900" alt="The OMW landing page hero over a public-domain painting" loading="lazy"></div></a><figcaption><span class="b">the paintings</span>Public-domain art from the Art Institute of Chicago, chosen for the season where the visitor is.</figcaption></figure>
+    <figure><a class="sh" href="img/s-landing-desktop.webp" data-name="the paintings" data-cap="Public-domain art from six museums, chosen for the season where the visitor is." data-w="1440" data-h="900"><div class="win"><img src="img/s-landing-desktop.webp" width="1440" height="900" alt="The OMW landing page hero over a public-domain painting" loading="lazy"></div></a><figcaption><span class="b">the paintings</span>209 public-domain paintings from six museums, among them the Art Institute of Chicago, The Met and the Rijksmuseum, chosen for the season where the visitor is.</figcaption></figure>
     <div>
       <p class="b">Lines from the page</p>
       <ul class="list">
@@ -355,7 +381,7 @@ figcaption .st { color: var(--green); } figcaption .st.m { color: var(--amber); 
 
 <p class="p" role="heading" aria-level="2"><span aria-hidden="true"><span class="u">mgruesbeck</span> <span class="w">~/portfolio/omw.now</span> <span class="ar">❯</span> </span><span class="cmd">cat .claude/skills/prerelease/SKILL.md</span> <span class="cm"># how agents’ work is checked</span></p>
 <div class="o">
-  <p>Agents wrote most of the code, so no single agent is trusted. Before anything ships, one command runs the same review: typecheck, lint, 418 unit tests and a test of every main screen, then an independent review by a second AI model and four focused reviews for security, correctness, offline use and design. Every finding is checked against the real code. I make every commit and deploy myself.</p>
+  <p>Agents wrote most of the code, so no single agent is trusted. Before anything ships, one command runs the same review: typecheck, lint, 817 unit tests and a test of every main screen, then an independent review by a second AI model and four focused reviews for security, correctness, offline use and design. Every finding is checked against the real code. I make every commit and deploy myself.</p>
   <p>Every database change gets a dated security review. The first one caught a serious hole: someone could turn a friend request into a friendship with anyone, and see that stranger’s plans. The fix:</p>
 <pre class="code nw" tabindex="0" aria-label="The fix, from migration 0013"><span class="dim">-- 0013_security.sql: no forged or unwanted friendships</span>
 revoke update on friendships from anon, authenticated;
@@ -368,7 +394,7 @@ create policy fr_accept on friendships for update to authenticated
 
 <p class="p" role="heading" aria-level="2"><span aria-hidden="true"><span class="u">mgruesbeck</span> <span class="w">~/portfolio/omw.now</span> <span class="ar">❯</span> </span><span class="cmd">wc --summary</span> <span class="cm"># by the numbers</span></p>
 <div class="o">
-  <div class="wc"><span class="b">8</span><span>days</span><span class="b">12</span><span>rounds of testing</span><span class="b">34</span><span>simulated testers</span><span class="b">418</span><span>unit tests</span><span class="b">84</span><span>database migrations</span><span class="b">18</span><span>security reviews</span></div>
+  <div class="wc"><span class="b">12</span><span>days</span><span class="b">13</span><span>rounds of testing</span><span class="b">34</span><span>simulated testers</span><span class="b">817</span><span>unit tests</span><span class="b">103</span><span>database migrations</span><span class="b">21</span><span>security reviews</span></div>
   <p class="dim">Expo SDK 58 · React Native Web · Supabase (Postgres, Auth, Realtime, Storage) · Cloudflare Workers · MapLibre + OpenFreeMap · Photon · Resend</p>
 </div>
 
